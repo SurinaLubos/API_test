@@ -23,7 +23,7 @@ public abstract class BaseTest {
         sharedAuthSpec = new RequestSpecBuilder()
                 .setContentType(ContentType.JSON)
                 .addHeader("x-api-key", API_KEY)
-                .addHeader("User-Agent", "PostmanRuntime/7.32.3") // Pomáha proti 403 blokovaniu
+                .addHeader("User-Agent", "PostmanRuntime/7.32.3")
                 .build();
     }
 
